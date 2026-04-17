@@ -1,0 +1,11 @@
+# data.yaml 这个文件用于标识训练和验证数据集的路径
+
+path: D:/graduated_design/code/dataset
+
+train: images/train
+val: images/val
+
+nc: 1
+
+names:
+  0: smoking
